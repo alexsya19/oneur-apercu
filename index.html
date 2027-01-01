@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Aperçu · Oneur · Investissement locatif clé en main, Paris et Côte d'Azur</title>
-<meta name="description" content="Oneur achète, rénove et loue votre investissement locatif à Paris, Nice, Cannes, Aix-en-Provence et Marseille. Barème d'honoraires publié.">
+<title>Aperçu · Oneur · Investissement immobilier premium, de Paris à Saint-Tropez</title>
+<meta name="description" content="Oneur accompagne une clientèle exigeante dans ses investissements immobiliers à Paris, Nice, Cannes, Aix-en-Provence, Marseille et Saint-Tropez : acquisition, rénovation et gestion. Près de 150 opérations depuis 2022.">
 <meta name="robots" content="noindex">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
-<meta property="og:title" content="Oneur · Investissement locatif clé en main, Paris et Côte d'Azur">
-<meta property="og:description" content="Oneur achète, rénove et loue votre investissement locatif à Paris, Nice, Cannes, Aix-en-Provence et Marseille. Barème d'honoraires publié.">
+<meta property="og:title" content="Oneur · Investissement immobilier premium, de Paris à Saint-Tropez">
+<meta property="og:description" content="Oneur accompagne une clientèle exigeante dans ses investissements immobiliers à Paris, Nice, Cannes, Aix-en-Provence, Marseille et Saint-Tropez : acquisition, rénovation et gestion. Près de 150 opérations depuis 2022.">
 <meta property="og:url" content="https://alexsya19.github.io/oneur-apercu/">
 <meta property="og:image" content="https://alexsya19.github.io/oneur-apercu/images/partage.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -85,7 +85,7 @@ header.nav-open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45d
 .hero .wrap{position:relative;z-index:2;padding-bottom:clamp(40px,7vw,80px);padding-top:140px;width:100%}
 .hero .label{color:#CFDFD4;margin-bottom:20px;text-shadow:0 1px 12px rgba(19,22,20,.55)}
 .hero h1{font-size:clamp(38px,6.4vw,76px);line-height:1.04;letter-spacing:-.015em;max-width:16ch}
-.hero p.lead{margin-top:22px;font-size:clamp(16px,1.6vw,19px);max-width:52ch;color:rgba(246,245,241,.9)}
+.hero p.lead{margin-top:22px;font-size:clamp(16px,1.6vw,19px);max-width:52ch;color:rgba(246,245,241,.9);text-wrap:balance}
 .hero .cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
 .hero-pro{margin-top:26px;font-size:14.5px;color:rgba(246,245,241,.84);max-width:60ch}
 .hero-pro a{border-bottom:1px solid rgba(246,245,241,.5);text-decoration:none;white-space:nowrap}
@@ -166,21 +166,53 @@ section{padding:clamp(64px,9vw,124px) 0}
 .btn-outline:hover{background:rgba(19,22,20,.06)}
 
 /* contact */
-.contact{background:var(--paper-dim)}
-.form{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:8px}
-.form .full{grid-column:1/-1}
-label{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:var(--ink-soft);margin-bottom:7px}
-input,textarea{width:100%;padding:13px 15px;border:1px solid rgba(19,22,20,.2);background:var(--paper);
-  font:15px var(--sans);color:var(--ink);border-radius:2px}
-input:focus,textarea:focus{outline:2px solid var(--euca);outline-offset:1px;border-color:transparent}
-textarea{min-height:120px;resize:vertical}
-.form button{grid-column:1/-1;justify-self:start;border:0;cursor:pointer;font:500 15px var(--sans)}
-.btn-wa{display:inline-flex;align-items:center;gap:9px;background:#1F7A4D}
-.btn-wa:hover{background:#19673F}
-.wa-note{grid-column:1/-1;font-size:12.5px;color:#6E736F;margin-top:-2px;max-width:46ch}
-.coord{font-size:15px;line-height:2}
+.contact{background:var(--paper-dim);text-align:center}
+.contact h2{font-size:clamp(32px,4.6vw,56px);line-height:1.1}
+.contact .label{color:var(--euca);margin-bottom:16px}
+.contact .texte{margin:18px auto 32px;max-width:46ch;font-size:17px;color:var(--ink-soft)}
+.contact .coord{margin-top:30px;font-size:15px;line-height:2}
 .coord a{text-decoration:none;border-bottom:1px solid rgba(19,22,20,.25)}
-@media(max-width:640px){.form{grid-template-columns:1fr}}
+.btn-wa{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:#1F7A4D}
+.btn-wa:hover{background:#19673F}
+.btn-grand{padding:17px 30px;font-size:16px}
+.wa-note{font-size:12.5px;color:#5F645F;margin:22px auto 0;max-width:58ch}
+.wa-fixe{position:fixed;right:22px;bottom:22px;z-index:40;border-radius:999px;padding:15px 24px;font-size:15px;
+  box-shadow:0 10px 30px rgba(19,22,20,.28);transition:opacity .25s,transform .25s,background .2s}
+.wa-fixe.cache{opacity:0;pointer-events:none;visibility:hidden;transform:translateY(12px)}
+@media(max-width:640px){.wa-fixe{left:16px;right:16px;bottom:calc(14px + env(safe-area-inset-bottom))}
+  .hero .cta .btn{width:100%;text-align:center}}
+
+/* chiffres */
+.trust .chiffres{display:grid;align-items:start;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:clamp(24px,4vw,56px);
+  list-style:none;padding:clamp(34px,4.5vw,56px) 0}
+.trust .chiffres b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(34px,3.6vw,46px);letter-spacing:0;line-height:1.1;white-space:nowrap;color:var(--paper)}
+.trust .chiffres span{letter-spacing:0;display:block;margin-top:8px;font-size:14.5px;color:var(--sable);max-width:30ch}
+.trust{padding:0}
+.trust .preuves{border-top:1px solid rgba(246,245,241,.16);padding:20px 0;gap:12px clamp(18px,4vw,54px)}
+
+/* recommandation et avis */
+.reco{text-align:center;padding-bottom:clamp(50px,6vw,84px)}
+.reco h2{font-size:clamp(30px,4.4vw,54px);line-height:1.1;max-width:20ch;margin:0 auto}
+.reco .texte{text-wrap:balance;margin:20px auto 0;max-width:54ch;font-size:17px;color:var(--ink-soft)}
+.avis{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;margin-top:48px;text-align:left}
+.avis figure{background:var(--paper-dim);padding:28px}
+.avis blockquote{font-family:var(--serif);font-size:18px;line-height:1.5}
+.avis figcaption{margin-top:16px;font-size:13.5px;color:var(--ink-soft)}
+
+/* gestion */
+.gestion{background:linear-gradient(180deg,#EFEDE6 0%,#E7E4DA 100%)}
+.gestion .cta{margin-top:40px}
+.precision{margin-top:22px;font-size:13.5px;color:#5F645F;border-left:2px solid var(--euca);padding-left:16px}
+
+/* équipe */
+.equipe{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:clamp(20px,2.4vw,30px)}
+.membre .portrait{aspect-ratio:1/1;background:var(--euca);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.membre .portrait img{width:100%;height:100%;object-fit:cover}
+.membre .portrait span{font-family:var(--serif);font-size:64px;color:#CFDFD4;letter-spacing:.04em}
+.membre h3{font-size:21px;margin-top:18px}
+.membre p{font-size:14.5px;color:var(--ink-soft);margin-top:4px}
+.membre a{font-size:13.5px}
+mark{background:#FFE9A8;color:#4A3800;padding:1px 6px}
 
 /* footer */
 footer{background:var(--ink);color:var(--sable);padding:clamp(48px,6vw,72px) 0 34px;font-size:13.5px}
@@ -218,73 +250,138 @@ footer a:hover{opacity:1;color:var(--paper)}
       <span></span><span></span><span></span>
     </button>
     <nav id="nav">
-      <a href="#services">Nos services</a>
+      <a href="#services">Accompagnement</a>
+      <a href="#gestion">Gestion</a>
       <a href="#realisations">Réalisations</a>
+      <a href="#equipe">Équipe</a>
       <a href="#honoraires">Honoraires</a>
-      <a href="#apporteurs" class="btn btn-outline btn-sm">Vous avez un bien&nbsp;?</a>
-      <a href="#contact" class="btn">Parlons de votre projet</a>
+      <a class="btn btn-wa " href="https://wa.me/33608008027?text=Bonjour%20Oneur%2C%20j%27ai%20un%20projet%20d%27investissement.%20Ville%20%3A%20...%20Budget%20%3A%20..." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.2-.7.1-.2.3-.7 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5 0-.2 0-.4 0-.5 0-.2-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1.1 2.8 1.2 3c.2.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.4M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2m0 18.2c-1.7 0-3.3-.5-4.7-1.3l-.3-.2-3.1.8.8-3-.2-.3a8.2 8.2 0 1 1 7.5 4"/></svg> Nous écrire</a>
     </nav>
   </div>
 </header>
 
 <div class="hero">
-  <img src="/oneur-apercu/images/nice-deux-pieces-chambre-1600.webp" srcset="/oneur-apercu/images/nice-deux-pieces-chambre-800.webp 800w, /oneur-apercu/images/nice-deux-pieces-chambre-1600.webp 1600w" sizes="100vw" alt="Chambre rénovée par Oneur dans un appartement locatif à Nice" width="1600" height="1067" fetchpriority="high">
+  <img src="/oneur-apercu/images/nice-deux-pieces-chambre-1600.webp" srcset="/oneur-apercu/images/nice-deux-pieces-chambre-800.webp 800w, /oneur-apercu/images/nice-deux-pieces-chambre-1600.webp 1600w" sizes="100vw" alt="Chambre rénovée par Oneur dans un appartement à Nice" width="1600" height="1067" fetchpriority="high">
   <div class="wrap">
-    <p class="label">Paris · Nice · Cannes · Aix-en-Provence · Marseille</p>
-    <h1>Nous achetons, nous rénovons, nous louons.</h1>
-    <p class="lead">Chasseur immobilier pour investisseurs. Notre barème d'honoraires est publié sur cette page, et le règlement de copropriété est lu avant l'offre, pas après le compromis.</p>
+    <p class="label">Paris · Nice · Cannes · Aix-en-Provence · Marseille · Saint-Tropez</p>
+    <h1>Votre patrimoine, dans les villes qui comptent.</h1>
+    <p class="lead">Oneur accompagne une clientèle exigeante dans ses investissements immobiliers, de la recherche du bien à sa gestion. De Paris à Saint-Tropez.</p>
     <div class="cta">
-      <a href="#contact" class="btn">Parlons de votre projet</a>
-      <a href="#realisations" class="btn btn-ghost">Voir nos réalisations</a>
+      <a class="btn btn-wa btn-grand" href="https://wa.me/33608008027?text=Bonjour%20Oneur%2C%20j%27ai%20un%20projet%20d%27investissement.%20Ville%20%3A%20...%20Budget%20%3A%20..." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.2-.7.1-.2.3-.7 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5 0-.2 0-.4 0-.5 0-.2-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1.1 2.8 1.2 3c.2.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.4M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2m0 18.2c-1.7 0-3.3-.5-4.7-1.3l-.3-.2-3.1.8.8-3-.2-.3a8.2 8.2 0 1 1 7.5 4"/></svg> Nous écrire sur WhatsApp</a>
+      <a href="#realisations" class="btn btn-ghost btn-grand">Voir nos réalisations</a>
     </div>
-    <p class="hero-pro">Agents, notaires, marchands de biens : nos clients sont positionnés, ce sont les biens qui manquent. <a href="#apporteurs">Ce que nous achetons et nos conditions d'apport</a></p>
   </div>
 </div>
 
 <div class="trust">
   <div class="wrap">
-    <ul>
+    <ul class="chiffres">
+      <li><b class="num">Près de 150</b><span>opérations menées</span></li>
+      <li><b class="num">Près de 45 M€</b><span>investis pour nos clients, rénovations et ameublement compris</span></li>
+      <li><b class="num">Depuis 2022</b><span>aux côtés des investisseurs</span></li>
+    </ul>
+    <ul class="preuves">
       <li><b>Carte professionnelle T</b> · n° CPI06052022000000151</li>
-      <li><b>Barème publié</b> · 7 % à l'acquisition</li>
+      <li><b>Copropriété auditée</b> · avant toute offre</li>
+      <li><b>Devis fermes et signés</b> · avant le début des travaux</li>
       <li><b>Honoraires dus à l'acte</b> · réglés par la comptabilité du notaire</li>
-      <li><b>Règlement de copropriété lu avant l'offre</b> · notre premier motif de refus</li>
     </ul>
   </div>
 </div>
 
-<section id="services">
+<section class="reco">
+  <div class="wrap rv">
+    <h2>On vient chez nous sur recommandation.</h2>
+    <p class="texte">La plupart de nos clients nous ont été présentés par un investisseur que nous avions déjà accompagné. Cette confiance est notre meilleure référence.</p>
+  </div>
+</section>
+
+<section id="services" style="padding-top:0">
   <div class="wrap">
     <div class="sec-head rv">
-      <p class="label">Nos services</p>
-      <h2>Trois étapes, un conseiller dédié.</h2>
-      <p>Un investisseur qui pilote seul son opération traite avec plusieurs interlocuteurs qui ne se parlent pas : l'agent, le courtier, l'artisan. Chaque passage de relais coûte des semaines de vacance. Oneur conduit les trois étapes, de la recherche du bien à sa mise en location.</p>
+      <p class="label">Accompagnement</p>
+      <h2>De la recherche du bien aux premiers loyers.</h2>
+      <p>Vous avez un patrimoine à construire, et peu de temps à y consacrer. Oneur prend chaque étape en charge. Les décisions, elles, vous reviennent.</p>
     </div>
     <div class="services">
       <article class="svc rv">
         <p class="step">Étape 01</p>
-        <h3>Trouver &amp; financer</h3>
-        <p>Recherche du bien sur le marché et en off-market, étude de rentabilité chiffrée, négociation, et mise en relation avec les courtiers et experts-comptables avec qui nous travaillons. Nous ne présentons un bien que si sa rentabilité résiste à nos hypothèses les plus prudentes.</p>
+        <h3>Trouver</h3>
+        <p>Recherche sur le marché et en off-market, étude chiffrée de la rentabilité, audit des éléments de copropriété, négociation. Nous vous mettons aussi en relation avec des courtiers et des experts-comptables.</p>
       </article>
       <article class="svc rv">
         <p class="step">Étape 02</p>
         <h3>Rénover &amp; aménager</h3>
-        <p>Conception, coordination des travaux, performance énergétique et ameublement complet. Devis ferme signé avant le premier coup de marteau : le budget ne bouge que sur un avenant que vous validez. Point d'avancement écrit, avec photos, à chaque étape.</p>
+        <p>Conception, coordination des travaux et ameublement complet. Les devis sont fermes et signés avant le début du chantier.</p>
       </article>
       <article class="svc rv">
         <p class="step">Étape 03</p>
-        <h3>Mettre en location</h3>
-        <p>Mise en valeur du bien, diffusion des annonces, visites, sélection du locataire, rédaction du bail et état des lieux d'entrée.</p>
+        <h3>Louer &amp; gérer</h3>
+        <p>Sélection du locataire, bail, état des lieux, puis gestion au quotidien par Oneur Management, à l'année ou en saisonnier.</p>
       </article>
     </div>
   </div>
 </section>
 
-<section id="realisations" style="padding-top:0">
+<section id="methode" style="padding-top:0">
+  <div class="wrap split">
+    <div class="rv">
+      <img src="/oneur-apercu/images/nice-deux-pieces-salon-1600.webp" srcset="/oneur-apercu/images/nice-deux-pieces-salon-800.webp 800w, /oneur-apercu/images/nice-deux-pieces-salon-1600.webp 1600w" sizes="(max-width:880px) 100vw, 600px" alt="Séjour rénové et meublé par Oneur dans un appartement à Nice" width="1600" height="1067" loading="lazy">
+    </div>
+    <div class="rv">
+      <p class="label" style="color:var(--euca);margin-bottom:14px">Notre rigueur</p>
+      <h2 style="font-size:clamp(28px,3.4vw,40px);line-height:1.14">Un investissement se vérifie avant de se signer.</h2>
+      <ul class="points">
+        <li>
+          <h3>La copropriété est auditée avant l'offre</h3>
+          <p>Règlement de copropriété, procès-verbaux d'assemblée générale, travaux votés, clauses qui limitent la location : nous passons ces éléments en revue avant toute offre, et vous savez ce que nous y avons relevé.</p>
+        </li>
+        <li>
+          <h3>Le budget des travaux est connu avant le chantier</h3>
+          <p>Aucun chantier ne commence sans devis fermes et signés.</p>
+        </li>
+        <li>
+          <h3>Vous gardez la main sur les décisions</h3>
+          <p>Nous préparons, nous documentons, nous exécutons. Chaque arbitrage vous revient.</p>
+        </li>
+      </ul>
+      <p class="precision">L'audit de copropriété est consultatif. Il éclaire votre décision, il ne constitue pas un avis juridique et ne remplace pas celui de votre notaire ou de votre avocat.</p>
+    </div>
+  </div>
+</section>
+
+<section id="gestion" class="gestion">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="label">Oneur Management</p>
+      <h2>Après l'acquisition, nous restons.</h2>
+      <p>Oneur Management est notre société de gestion. Elle s'occupe des biens que nous avons trouvés pour vous, et de ceux que vous possédez déjà.</p>
+    </div>
+    <div class="services">
+      <article class="svc rv">
+        <h3>La location</h3>
+        <p>Annonces, visites, sélection du locataire, bail et états des lieux.</p>
+      </article>
+      <article class="svc rv">
+        <h3>Le quotidien</h3>
+        <p>Loyers, quittances, relances, entretien : un seul interlocuteur pour le locataire et pour vous.</p>
+      </article>
+      <article class="svc rv">
+        <h3>Le saisonnier</h3>
+        <p>Annonces, tarifs, accueil des voyageurs, ménage et maintenance, lorsque la copropriété et la commune le permettent.</p>
+      </article>
+    </div>
+    <div class="cta rv"><a class="btn btn-wa " href="https://wa.me/33608008027?text=Bonjour%20Oneur%2C%20j%27aimerais%20vous%20confier%20la%20gestion%20d%27un%20bien.%20Ville%20%3A%20...%20Surface%20%3A%20..." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.2-.7.1-.2.3-.7 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5 0-.2 0-.4 0-.5 0-.2-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1.1 2.8 1.2 3c.2.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.4M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2m0 18.2c-1.7 0-3.3-.5-4.7-1.3l-.3-.2-3.1.8.8-3-.2-.3a8.2 8.2 0 1 1 7.5 4"/></svg> Confier un bien en gestion</a></div>
+  </div>
+</section>
+
+
+<section id="realisations" >
   <div class="wrap">
     <div class="sec-head rv">
       <p class="label">Réalisations</p>
       <h2>Trois opérations, budget complet et rendement net.</h2>
-      <p>Chaque opération est présentée avec son budget total, nos honoraires et les frais d'acte compris, et le rendement net qu'elle produit.</p>
+      <p>Chaque opération est présentée avec son budget total, honoraires et frais d'acte compris, et son rendement net.</p>
     </div>
     <div class="projects">
       <article class="proj rv">
@@ -296,7 +393,7 @@ footer a:hover{opacity:1;color:var(--paper)}
             <div><dt>Budget total</dt><dd class="num">167 300 €</dd></div>
             <div><dt>Rendement net</dt><dd class="num">6,9 %</dd></div>
           </dl>
-          <p class="when">Projet livré en 2023 · bail étudiant l'année, saisonnier l'été</p>
+          <p class="when">Opération réalisée en 2022 · bail étudiant l'année, saisonnier l'été</p>
         </div>
       </article>
       <article class="proj rv">
@@ -308,7 +405,7 @@ footer a:hover{opacity:1;color:var(--paper)}
             <div><dt>Budget total</dt><dd class="num">222 900 €</dd></div>
             <div><dt>Rendement net</dt><dd class="num">6,6 %</dd></div>
           </dl>
-          <p class="when">Projet livré en 2023 · location saisonnière</p>
+          <p class="when">Opération réalisée en 2022 · location saisonnière</p>
         </div>
       </article>
       <article class="proj rv">
@@ -320,7 +417,7 @@ footer a:hover{opacity:1;color:var(--paper)}
             <div><dt>Budget total</dt><dd class="num">337 400 €</dd></div>
             <div><dt>Rendement net</dt><dd class="num">4,7 %</dd></div>
           </dl>
-          <p class="when">Projet livré en 2023 · location meublée à l'année</p>
+          <p class="when">Opération réalisée en 2022 · location meublée à l'année</p>
         </div>
       </article>
     </div>
@@ -328,45 +425,33 @@ footer a:hover{opacity:1;color:var(--paper)}
       copropriété, de la taxe foncière, de l'assurance et des honoraires de gestion, rapportés au
       budget total de l'opération, acquisition, frais d'acte, travaux, ameublement et honoraires
       ONEUR compris. Hors financement et hors fiscalité personnelle, qui dépendent de votre situation.
-      Ces opérations ont été livrées en 2023, dans les conditions de crédit de l'époque : elles ne préjugent
+      Ces opérations ont été réalisées en 2022, dans les conditions de crédit de l'époque : elles ne préjugent
       pas des performances futures.</p>
   </div>
 </section>
 
-<section id="apporteurs" class="sourcing">
+<section id="equipe" style="padding-top:0">
   <div class="wrap">
-    <div class="src-grid">
-      <div class="rv">
-        <p class="label">Agents, notaires, marchands de biens</p>
-        <h2>Nous achetons pour nos clients. Ce qui manque, ce sont les biens.</h2>
-        <p class="src-lead">Nos clients sont positionnés et financés. Si vous avez un appartement à vendre à Paris, Nice, Cannes, Aix-en-Provence ou Marseille, envoyez-le nous : vous saurez rapidement si nous nous positionnons, et si c'est non, vous saurez pourquoi.</p>
-        <div class="cta" style="margin-top:26px">
-          <a class="btn btn-wa" target="_blank" rel="noopener" href="https://wa.me/33608008027?text=Bonjour%20Oneur%2C%20j'ai%20un%20bien%20%C3%A0%20vous%20proposer.%20Ville%20%3A%20...%20Surface%20%3A%20...%20Prix%20%3A%20...">
-            <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.2-.7.1-.2.3-.7 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5 0-.2 0-.4 0-.5 0-.2-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1.1 2.8 1.2 3c.2.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.4M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2m0 18.2c-1.7 0-3.3-.5-4.7-1.3l-.3-.2-3.1.8.8-3-.2-.3a8.2 8.2 0 1 1 7.5 4"/></svg>
-            Nous proposer un bien
-          </a>
-          <a href="mailto:contact@oneur.fr?subject=Proposition%20de%20bien" class="btn btn-outline">Par email</a>
-        </div>
-      </div>
-      <div class="rv">
-        <h3 class="src-h3">Ce que nous achetons</h3>
-        <ul class="criteria">
-          <li><b>Studios et petites surfaces</b> en priorité, du studio au trois-pièces</li>
-          <li><b>Travaux bienvenus</b>, y compris lourds : la rénovation est notre métier</li>
-          <li><b>Paris, Nice, Cannes, Aix-en-Provence, Marseille</b> et leurs environs immédiats</li>
-          <li><b>Off-market bienvenu</b>, y compris successions et dossiers sensibles</li>
-        </ul>
-
-        <h3 class="src-h3" style="margin-top:30px">Comment nous travaillons avec vous</h3>
-        <ul class="criteria">
-          <li><b>Vous conservez l'intégralité de vos honoraires.</b> Nos honoraires d'acquisition sont facturés à notre client acquéreur, pas prélevés sur les vôtres</li>
-          <li><b>Réglés par la comptabilité du notaire</b>, à la signature de l'acte : vous n'avez rien à recouvrer auprès de nous</li>
-          <li><b>Antériorité reconnue par écrit</b> dès réception du dossier, et aucun contact direct avec le vendeur sans vous</li>
-        </ul>
-
-        <h3 class="src-h3" style="margin-top:30px">Ce que nous purgeons avant de nous positionner</h3>
-        <p class="src-note" style="font-size:15px;color:var(--ink-soft)">Nous lisons le règlement de copropriété et les procès-verbaux d'assemblée générale avant de faire une offre. Clause d'habitation bourgeoise, interdiction de la location courte durée, quote-part de travaux votés : c'est notre travail, il est fait chez nous, et c'est notre premier motif de refus. Vous ne perdez pas un compromis sur une clause découverte trois semaines trop tard. Envoyez sans pré-qualifier.</p>
-      </div>
+    <div class="sec-head rv">
+      <p class="label">L'équipe</p>
+      <h2>Vous savez à qui vous parlez.</h2>
+    </div>
+    <div class="equipe">
+      <article class="membre rv">
+        <div class="portrait"><span aria-hidden="true">DA</span></div>
+        <h3>David-Alexandre Sibony</h3>
+        <p>Président</p>
+      </article>
+      <article class="membre rv">
+        <div class="portrait"><span aria-hidden="true">CR</span></div>
+        <h3>Christopher Rolt</h3>
+        <p><mark>À compléter : fonction</mark></p>
+      </article>
+      <article class="membre rv">
+        <div class="portrait"><span aria-hidden="true">PL</span></div>
+        <h3>Pierre-Louis</h3>
+        <p>Directeur des opérations</p>
+      </article>
     </div>
   </div>
 </section>
@@ -375,75 +460,60 @@ footer a:hover{opacity:1;color:var(--paper)}
   <div class="wrap">
     <div class="sec-head rv">
       <p class="label">Honoraires</p>
-      <h2>Nos honoraires, avant le premier rendez-vous.</h2>
-      <p>Le prix de la recherche est sur cette page, avec son minimum. La discussion commence sur le bien, pas sur le tarif.</p>
+      <h2>Des honoraires clairs, dès le départ.</h2>
+      <p>Vous les connaissez avant notre premier échange.</p>
     </div>
     <div class="grid-fees">
       <div class="fee rv">
         <p class="pct num">7 %</p>
         <h3>Recherche et acquisition</h3>
-        <p>Du prix du bien FAI, honoraires minimum 10 000 €. Recherche, négociation, financement et suivi jusqu'à la signature.</p>
+        <p>Du prix du bien, frais d'agence inclus, avec un minimum de 10 000 €. Recherche, négociation et suivi jusqu'à la signature.</p>
+      </div>
+      <div class="fee rv">
+        <p class="pct num">5 %</p>
+        <h3>Gestion, location meublée</h3>
+        <p>Des sommes effectivement encaissées pour votre compte. Option garantie loyers impayés : 2,8 %. Honoraires de mise en location et d'état des lieux détaillés au contrat de gestion, dans les limites des plafonds légaux applicables à la commune.</p>
+      </div>
+      <div class="fee rv">
+        <p class="pct num">20 %</p>
+        <h3>Gestion, location saisonnière</h3>
+        <p>Des loyers TTC. Annonces, tarification, accueil des voyageurs, ménage et maintenance coordonnés, sur les biens où la copropriété et la commune le permettent.</p>
       </div>
     </div>
-    <p class="note rv">Les honoraires de rénovation et de mise en location sont chiffrés projet par projet et communiqués avant tout engagement. Aucun frais n'est prélevé sans devis signé.</p>
+    <p class="note rv">Les honoraires de rénovation sont chiffrés projet par projet et communiqués avant tout engagement. Aucun frais n'est prélevé sans devis signé.</p>
   </div>
 </section>
 
-<section id="methode">
-  <div class="wrap split">
-    <div class="rv">
-      <img src="/oneur-apercu/images/cannes-studio-cuisine-1600.webp" srcset="/oneur-apercu/images/cannes-studio-cuisine-800.webp 800w, /oneur-apercu/images/cannes-studio-cuisine-1600.webp 1600w" sizes="(max-width:880px) 100vw, 600px" alt="Cuisine équipée d'un appartement rénové par Oneur" width="1600" height="1067" loading="lazy">
-    </div>
-    <div class="rv">
-      <p class="label" style="color:var(--euca);margin-bottom:14px">La méthode</p>
-      <h2 style="font-size:clamp(28px,3.4vw,40px);line-height:1.14">Pourquoi les investisseurs nous confient leur projet.</h2>
-      <ul class="points">
-        <li>
-          <h3>Nous purgeons les deux points qui font échouer les opérations</h3>
-          <p>Le règlement de copropriété d'abord : une clause d'habitation bourgeoise ou une interdiction de location courte durée rend un bien inexploitable. Nous la lisons avant l'offre, pas après le compromis. Le financement ensuite : chaque dossier est testé à un taux supérieur au taux obtenu, pour que l'opération tienne même si le marché se retourne.</p>
-        </li>
-        <li>
-          <h3>La rénovation est pensée pour durer</h3>
-          <p>Performance énergétique, matériaux tenables dans le temps, ameublement conçu pour la location.</p>
-        </li>
-        <li>
-          <h3>Vous gardez la main sur les décisions</h3>
-          <p>Chaque arbitrage vous revient. Nous préparons, documentons, exécutons.</p>
-        </li>
-      </ul>
+<section id="apporteurs">
+  <div class="wrap">
+    <div class="src-grid">
+      <div class="rv sourcing" style="background:none">
+        <p class="label">Professionnels</p>
+        <h2>Vous avez un bien à nous proposer ?</h2>
+        <p class="src-lead">Agents, notaires, marchands de biens : nous recherchons des biens pour nos clients à Paris, Nice, Cannes, Aix-en-Provence, Marseille et Saint-Tropez.</p>
+      </div>
+      <div class="rv">
+        <ul class="criteria">
+          <li><b>Off-market bienvenu</b>, y compris successions et dossiers sensibles</li>
+          <li><b>Travaux bienvenus</b>, la rénovation fait partie de notre métier</li>
+          <li><b>Envoyez sans pré-qualifier</b>, nous étudions nous-mêmes la copropriété</li>
+        </ul>
+        <p style="margin-top:24px"><a href="https://wa.me/33608008027?text=Bonjour%20Oneur%2C%20j%27ai%20un%20bien%20%C3%A0%20vous%20proposer.%20Ville%20%3A%20...%20Surface%20%3A%20...%20Prix%20%3A%20..." target="_blank" rel="noopener">Proposer un bien sur WhatsApp</a></p>
+      </div>
     </div>
   </div>
 </section>
 
 <section id="contact" class="contact">
-  <div class="wrap split">
-    <div class="rv">
-      <p class="label" style="color:var(--euca);margin-bottom:14px">Contact</p>
-      <h2 style="font-size:clamp(28px,3.4vw,40px);line-height:1.14">Parlons de votre projet.</h2>
-      <p style="margin-top:16px;color:var(--ink-soft);max-width:44ch">Décrivez-nous en quelques lignes ce que vous cherchez : budget, ville, horizon. La conversation se poursuit directement sur WhatsApp, sans formulaire interminable.</p>
-      <p style="margin-top:14px;color:var(--ink-soft);max-width:44ch;font-size:15px">Nos clients sont aujourd'hui plus nombreux que les biens qui passent nos critères. Dites-nous votre ville, votre budget et votre horizon : nous vous écrivons dès qu'un dossier vous correspond.</p>
-      <p class="coord" style="margin-top:28px">
-        <a href="https://wa.me/33608008027" target="_blank" rel="noopener">Écrire sur WhatsApp</a><br>
-        <a href="mailto:contact@oneur.fr">contact@oneur.fr</a><br>
-        <a href="tel:+33608008027">+33 6 08 00 80 27</a><br>
-        10 rue de la Boétie, 75008 Paris
-      </p>
-    </div>
-    <form class="form rv" id="waform" data-whatsapp="33608008027">
-      <div><label for="n">Nom</label><input id="n" name="nom" autocomplete="name" required></div>
-      <div><label for="t">Téléphone</label><input id="t" name="tel" type="tel" autocomplete="tel"></div>
-      <div class="full"><label for="e">Email</label><input id="e" name="email" type="email" autocomplete="email"></div>
-      <div class="full"><label for="m">Votre projet</label><textarea id="m" name="message" placeholder="Ville recherchée, budget d'acquisition, objectif de rendement…"></textarea></div>
-      <button type="submit" class="btn btn-wa">
-        <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.2-.7.1-.2.3-.7 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5 0-.2 0-.4 0-.5 0-.2-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1.1 2.8 1.2 3c.2.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.4M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2m0 18.2c-1.7 0-3.3-.5-4.7-1.3l-.3-.2-3.1.8.8-3-.2-.3a8.2 8.2 0 1 1 7.5 4"/></svg>
-        Continuer sur WhatsApp
-      </button>
-      <p class="wa-note">Votre message est composé dans votre navigateur puis envoyé depuis votre propre
-        compte WhatsApp, après relecture. Aucune donnée n'est stockée sur ce site. Les informations
-        transmises sont traitées par ONEUR SAS, responsable de traitement, aux seules fins de répondre à
-        votre demande, et transitent par WhatsApp (Meta Platforms Ireland). Vos droits d'accès, de
-        rectification et d'effacement s'exercent à contact@oneur.fr.</p>
-    </form>
+  <div class="wrap rv">
+    <p class="label">Contact</p>
+    <h2>Parlons de votre projet.</h2>
+    <p class="texte">Une ville, un budget, un horizon : écrivez-nous sur WhatsApp, vous échangez directement avec nous.</p>
+    <a class="btn btn-wa btn-grand" href="https://wa.me/33608008027?text=Bonjour%20Oneur%2C%20j%27ai%20un%20projet%20d%27investissement.%20Ville%20%3A%20...%20Budget%20%3A%20..." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.2-.7.1-.2.3-.7 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5 0-.2 0-.4 0-.5 0-.2-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1.1 2.8 1.2 3c.2.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.4M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2m0 18.2c-1.7 0-3.3-.5-4.7-1.3l-.3-.2-3.1.8.8-3-.2-.3a8.2 8.2 0 1 1 7.5 4"/></svg> Ouvrir la conversation WhatsApp</a>
+    <p class="coord"><a href="mailto:contact@oneur.fr">contact@oneur.fr</a><br>10 rue de la Boétie, 75008 Paris</p>
+    <p class="wa-note">Le bouton ouvre votre application WhatsApp avec un message que vous relisez avant de l'envoyer. Ce site
+      n'enregistre rien. Vos informations servent seulement à vous répondre :
+      <a href="/oneur-apercu/politique-de-confidentialite">politique de confidentialité</a>.</p>
   </div>
 </section>
 
@@ -452,12 +522,13 @@ footer a:hover{opacity:1;color:var(--paper)}
     <div class="f-top">
       <div>
         <p class="logo"><svg class="logo-svg" viewBox="0 0 908.59 251.26" fill="currentColor" role="img" aria-label="Oneur"><path d="M263.94,154.88c0-50.8,31.89-87.89,82.92-87.89,50.8,0,82.93,37.09,82.93,87.89S397.66,243,346.86,243C295.83,243,263.94,205.67,263.94,154.88Zm137.73,0c0-34-16.06-63.79-54.81-63.79s-55.05,29.77-55.05,63.79c0,34.25,16.31,64,55.05,64S401.67,189.13,401.67,154.88Z"/><path d="M554.76,156.06v83.4h-25V163.14c0-16.3-6.85-26.69-23.87-26.69-19.13,0-31.42,11.57-31.42,29.53v73.48h-24.8V118.73h24.8v15.59h.48c6.38-9.45,18.9-18.9,39.69-18.9C537,115.42,554.76,128.42,554.76,156.06Z"/><path d="M661.78,202.6h24.8c-6.14,22.92-24.09,40.4-55,40.4-37.57,0-60.48-26-60.48-63.79,0-39.22,22.91-63.79,59.3-63.79,39,0,58.11,27.17,58.11,70.17H595.86c0,20.32,13,37.09,35,37.09C651.38,222.68,659.65,209.92,661.78,202.6Zm-65.92-35.44h67.81c0-18.66-13.23-32.13-33.31-32.13S595.86,148.5,595.86,167.16Z"/><path d="M809.67,118.73V239.46H784.86v-15.6h-.47c-6.38,9.45-18.9,18.9-39.69,18.9-22.44,0-40.16-13-40.16-40.63v-83.4h25V195c0,16.3,6.85,26.7,23.86,26.7,19.14,0,31.42-11.58,31.42-29.53V118.73Z"/><path d="M901.57,116.6V140h-.48c-23.86-4-43,12-43,37.8v61.67h-24.8V118.73h24.8v22.68h.48c6.38-15.12,16.3-25.51,32.13-25.51A76.88,76.88,0,0,1,901.57,116.6Z"/><path d="M211.49,231.18V93.68a9.82,9.82,0,0,0-4.67-8.41L113.28,17.45a7,7,0,0,0-8.41,0L11.33,85.27a9.82,9.82,0,0,0-4.67,8.41v137.5c0,5.61,3.74,9.35,9.35,9.35H203.08C208.69,240.53,212.43,236.79,211.49,231.18ZM162.73,179a59.85,59.85,0,0,1-22.62,22.73A62.48,62.48,0,0,1,108.54,210a58.9,58.9,0,0,1-43.35-18.06q-18-18.07-17.95-43.89,0-27.66,20.28-46.11,17.81-16,40.91-16.06a62.56,62.56,0,0,1,31.41,8.36,60.26,60.26,0,0,1,22.94,22.67A60.92,60.92,0,0,1,171,147.78,62,62,0,0,1,162.73,179Z"/><path d="M109.12,113.58a32,32,0,0,0-32,32c0,11.78,6.42,20.65,14.31,28.7l17.65,18,17.65-18c7.88-8.05,14.31-16.92,14.31-28.7A32,32,0,0,0,109.12,113.58Zm0,51.16a18.71,18.71,0,1,1,18.7-18.7A18.71,18.71,0,0,1,109.12,164.74Z"/></svg></p>
-        <p style="margin-top:14px;max-width:34ch">ONEUR SAS achète, rénove et met en location des biens à Paris, Nice, Cannes, Aix-en-Provence et Marseille. Carte T. Barème publié.</p>
+        <p style="margin-top:14px;max-width:34ch">ONEUR SAS accompagne des investisseurs à Paris, Nice, Cannes, Aix-en-Provence, Marseille et Saint-Tropez.</p>
       </div>
       <div>
         <h4>Naviguer</h4>
         <ul>
-          <li><a href="#services">Nos services</a></li>
+          <li><a href="#services">Accompagnement</a></li>
+          <li><a href="#gestion">Gestion</a></li>
           <li><a href="#realisations">Réalisations</a></li>
           <li><a href="#honoraires">Honoraires</a></li>
           <li><a href="#apporteurs">Proposer un bien</a></li>
@@ -467,9 +538,8 @@ footer a:hover{opacity:1;color:var(--paper)}
       <div>
         <h4>Nous joindre</h4>
         <ul>
-          <li><a href="https://wa.me/33608008027" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><a href="https://wa.me/33608008027?text=Bonjour%20Oneur%2C%20j%27ai%20un%20projet%20d%27investissement.%20Ville%20%3A%20...%20Budget%20%3A%20..." target="_blank" rel="noopener">WhatsApp</a></li>
           <li><a href="mailto:contact@oneur.fr">contact@oneur.fr</a></li>
-          <li><a href="tel:+33608008027">+33 6 08 00 80 27</a></li>
           <li>10 rue de la Boétie, 75008 Paris</li>
         </ul>
       </div>
@@ -483,12 +553,14 @@ footer a:hover{opacity:1;color:var(--paper)}
       ONEUR SAS au capital de 10 000 € · Siège social : 10 rue de la Boétie, 75008 Paris ·
       RCS Paris 917 961 815 · TVA FR70917961815 ·
       Carte professionnelle transaction sur immeubles et fonds de commerce n° CPI06052022000000151 ·
-      Ne détient pas de fonds pour le compte de tiers ·
+      Oneur Management : carte professionnelle gestion immobilière n° <mark>À compléter : numéro de carte G</mark>, garantie financière <mark>À compléter : organisme</mark> · Ne détient pas de fonds pour le compte de tiers au titre de l'activité de transaction ·
       Médiateur de la consommation : Médiation Consommation Développement (MED CONSO DEV).
-      <br>© 2026 Oneur. Tous droits réservés.
+      <br>© 2027 Oneur. Tous droits réservés.
     </p>
   </div>
 </footer>
+
+<a id="wa-fixe" class="btn btn-wa wa-fixe cache" href="https://wa.me/33608008027?text=Bonjour%20Oneur%2C%20j%27ai%20un%20projet%20d%27investissement.%20Ville%20%3A%20...%20Budget%20%3A%20..." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.2-.7.1-.2.3-.7 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5 0-.2 0-.4 0-.5 0-.2-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1.1 2.8 1.2 3c.2.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.4M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2m0 18.2c-1.7 0-3.3-.5-4.7-1.3l-.3-.2-3.1.8.8-3-.2-.3a8.2 8.2 0 1 1 7.5 4"/></svg> Écrire sur WhatsApp</a>
 
 <script>
 (function(){
@@ -513,19 +585,17 @@ footer a:hover{opacity:1;color:var(--paper)}
     document.querySelectorAll('.rv').forEach(function(el,i){el.style.transitionDelay=(i%3*70)+'ms';io.observe(el);});
   }else{document.querySelectorAll('.rv').forEach(function(el){el.classList.add('in');});}
 
-  // Formulaire -> conversation WhatsApp (aucune donnée stockée)
-  var f=document.getElementById('waform');
-  if(f){f.addEventListener('submit',function(e){
-    e.preventDefault();
-    var v=function(id){return (document.getElementById(id).value||'').trim();};
-    var l=["Bonjour Oneur, je vous écris depuis votre site."];
-    if(v('n')) l.push("Je m'appelle "+v('n')+".");
-    if(v('m')) l.push("Mon projet : "+v('m'));
-    var c=[]; if(v('t')) c.push("tél. "+v('t')); if(v('e')) c.push(v('e'));
-    if(c.length) l.push("Vous pouvez me joindre : "+c.join(" · "));
-    window.open("https://wa.me/"+f.dataset.whatsapp+"?text="+encodeURIComponent(l.join("\n")),"_blank","noopener");
-  });}
+  // Bouton WhatsApp toujours à portée, sauf là où un grand bouton est déjà à l'écran
+  var fixe=document.getElementById('wa-fixe'), hero=document.querySelector('.hero .cta'), contact=document.getElementById('contact');
+  if('IntersectionObserver' in window){
+    var vus={};
+    var ou=new IntersectionObserver(function(es){
+      es.forEach(function(e){vus[e.target===hero?'h':'c']=e.isIntersecting;});
+      fixe.classList.toggle('cache',!!(vus.h||vus.c));
+    });
+    ou.observe(hero);ou.observe(contact);
+  }else{fixe.classList.remove('cache');}
 })();
 </script>
-<p style="position:fixed;left:0;right:0;bottom:0;z-index:99;margin:0;padding:10px 16px;background:#7a1f3d;color:#fff;font:600 14px/1.4 system-ui,sans-serif;text-align:center">Aperçu de travail du 31 décembre à 15:28 (Paris), informations en cours de vérification. Le site officiel est <a style="color:#fff" href="https://oneur.fr">oneur.fr</a></p></body>
+<style>.wa-fixe{bottom:84px!important}footer{padding-bottom:110px!important}</style><p style="position:fixed;left:0;right:0;bottom:0;z-index:99;margin:0;padding:10px 16px;background:#7a1f3d;color:#fff;font:600 14px/1.4 system-ui,sans-serif;text-align:center">Aperçu de travail du 1 janvier à 13:03 (Paris), informations en cours de vérification. Le site officiel est <a style="color:#fff" href="https://oneur.fr">oneur.fr</a></p></body>
 </html>
